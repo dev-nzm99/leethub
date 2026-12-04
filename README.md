@@ -66,6 +66,7 @@ It serves as a personal record of my problem-solving journey and continuous impr
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/dev-nzm99/leethub/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/dev-nzm99/leethub/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/dev-nzm99/leethub/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/dev-nzm99/leethub/tree/main/0027-remove-element/) | Easy |
@@ -124,6 +125,15 @@ It serves as a personal record of my problem-solving journey and continuous impr
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dev-nzm99/leethub/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/dev-nzm99/leethub/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0567-permutation-in-string](https://github.com/dev-nzm99/leethub/tree/main/0567-permutation-in-string/) | Medium |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/dev-nzm99/leethub/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/dev-nzm99/leethub/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/dev-nzm99/leethub/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
